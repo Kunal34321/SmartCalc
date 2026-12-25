@@ -1,0 +1,6 @@
+
+# SmartCalc runtime uses Python standard library.
+# Tkinter is included with most standard Windows Python installations.
+
+# Optional: required only for building Windows executables
+pyinstaller>=6.0
